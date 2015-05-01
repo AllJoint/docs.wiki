@@ -4,6 +4,11 @@
 `# mount -t cifs -o noperm,username=1,password=1 //192.168.100.1/obmen /home/obmen`
 
 **Установка Ubuntu в OpenVZ контейнер ALTLinux**  
+Ссылки по теме:  
+[ALTLinux OpenVZ Wiki](http://www.altlinux.org/OpenVZ)  
+["Виртуализация с OpenVZ" на Хабрахабр](http://habrahabr.ru/post/211915/)
+
+
 Устанавливаем OpenVZ:  
 `# apt-get install vzctl kernel-image-ovz-el`  
 скачиваем шаблон ОС для Ubuntu: [Ubuntu 14.04 OpenVZ template](http://download.openvz.org/template/precreated/ubuntu-14.04-x86-minimal.tar.gz)  
