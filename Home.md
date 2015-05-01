@@ -1,5 +1,8 @@
 # Документация Alljoint
 
+**Настройка Putty для логина по ключам авторизации**  
+[Сюда](http://blog.matros.com.ua/ssh-аутентификация-через-putty/)
+
 **Монтирование windows разделов:**  
 `# mount -t cifs -o noperm,username=1,password=1 //192.168.100.1/obmen /home/obmen`
 
