@@ -49,7 +49,7 @@ CPUUNITS - задает приоритет использования проце
 `# apt-get update`  
 Устанавливаем пакеты локализации:  
 `# apt-get install unicode-data language-pack-ru-base`  
-`# nano /etc/default/locale` отредактировать `LANG="ru_RU.UTF-8"`  
+`# vim /etc/default/locale` отредактировать `LANG="ru_RU.UTF-8"`  
 Обновляем Ubuntu:  
 `# apt-get dist-upgrade`  
 Изменяем часовой пояс на наш:  
