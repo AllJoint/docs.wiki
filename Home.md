@@ -58,7 +58,9 @@ CPUUNITS - задает приоритет использования проце
 `# apt-get install software-properties-common`
 
 **Использование vzdump для backup-а**  
-`# vzdump --compress --dumpdir /home/backup --stop 200`
+`# vzdump --compress --dumpdir /home/backup --stop 200`  
+можно использовать приостановку, вместо остановки VPS:  
+`# vzdump --compress --dumpdir /home/backup --suspend 200`  
 
 **Использование vzdump для восстановления**  
 `# vzdump --restore /home/vzdump-200.tgz 200`
