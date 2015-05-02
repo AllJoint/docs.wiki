@@ -57,6 +57,12 @@ CPUUNITS - задает приоритет использования проце
 Устанавливаем утилиты для apt:  
 `# apt-get install software-properties-common`
 
+**Использование vzdump для backup-а**  
+`# vzdump --compress --dumpdir /home/backup --stop 200`
+
+**Использование vzdump для восстановления**  
+`# vzdump --restore /home/vzdump-200.tgz 200`
+
 **Изменение часового пояса в Ubuntu**  
 `# dpkg-reconfigure tzdata`
 
