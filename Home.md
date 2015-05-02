@@ -54,7 +54,8 @@ CPUUNITS - задает приоритет использования проце
 `# apt-get dist-upgrade`  
 Изменяем часовой пояс на наш:  
 `# dpkg-reconfigure tzdata`  
-
+Устанавливаем утилиты для apt:  
+`# apt-get install software-properties-common`
 
 **Изменение часового пояса в Ubuntu**  
 `# dpkg-reconfigure tzdata`
